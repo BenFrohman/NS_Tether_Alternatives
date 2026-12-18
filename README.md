@@ -8,7 +8,7 @@ Author: [Benjamin Stanley Frohman](https://orcid.org/0009-0006-7068-3718) (ORCID
 Exploratory Lean formalizations and papers for alternative tether designs.
 
 **Author:** Benjamin Stanley Frohman  
-**Status:** Experimental. No claim that the Millennium Problem is solved.
+Exploratory Lean 4 formalizations and notes for alternative tether designs.
 
 ## Tracks
 
