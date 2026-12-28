@@ -47,7 +47,7 @@ Copyright (c) 2026 Benjamin Stanley Frohman.
 
 ## Status of the Lean files (2026-11-16)
 
-The repository has a `lakefile.lean`, `lean-toolchain` and `lake-manifest.json`, pinned to Lean `v4.30.0-rc1` and Mathlib `v4.30.0-rc1` (the same pin as BenFrohman/NS_Millennium_Proof). CI (`.github/workflows/lean.yml`) runs `lake build`, a no-sorry/axiom token scan and a `#print axioms` audit on every push and pull request.
+The repository has a `lakefile.lean`, `lean-toolchain` and `lake-manifest.json`, pinned to Lean `v4.30.0-rc1` and Mathlib `v4.30.0-rc1` (the same pin as BenFrohman/ns-tether-conditional-regularity-lean). CI (`.github/workflows/lean.yml`) runs `lake build`, a no-sorry/axiom token scan and a `#print axioms` audit on every push and pull request.
 
 - `NonSymmetric/NonSymmetricTether.lean` is built. It defines an experimental non-symmetric kernel and proves one theorem, `nonSymmetricTetherKernel_diag` (the diagonal `B(F,F)` vanishes), using only `propext`, `Classical.choice` and `Quot.sound`.
 - `TrajectoryDistinction.lean` is built. It imports `NS_Millennium_Proof.Modules.ArnoldGeometric`, pinned by `lakefile.lean` to NS_Millennium_Proof commit `aa04c4feec0813c16778a016dc793dc9c542e6bd`. It contains two type definitions and no theorems.
