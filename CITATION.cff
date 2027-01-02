@@ -12,3 +12,4 @@ authors:
 repository-code: "https://github.com/BenFrohman/NS_Tether_Alternatives"
 license: Apache-2.0
 abstract: "Exploratory, uncompiled Lean sketches and notes for alternative tether designs: an a-posteriori route on classical 3D Navier–Stokes and the +κ (anti-damping) sign variant. No regularity claims."
+doi: "10.5281/zenodo.24810457"
